@@ -1,16 +1,16 @@
 {
   "partner": "tchibo",
   "pageSize": 300,
-  "total": 24336,
-  "lastUpdated": "2026-11-30T21:32:51.420715Z",
+  "total": 25110,
+  "lastUpdated": "2026-12-02T05:50:45.157874Z",
   "source": "productsup",
   "categories": {
     "elektronika": {
-      "total": 16,
+      "total": 44,
       "pages": 1
     },
     "haztartasi_gepek": {
-      "total": 8,
+      "total": 9,
       "pages": 1
     },
     "szamitastechnika": {
@@ -30,7 +30,7 @@
       "pages": 1
     },
     "otthon": {
-      "total": 1099,
+      "total": 1142,
       "pages": 4
     },
     "lakberendezes": {
@@ -38,7 +38,7 @@
       "pages": 1
     },
     "konyha_fozes": {
-      "total": 341,
+      "total": 350,
       "pages": 2
     },
     "kert": {
@@ -46,27 +46,27 @@
       "pages": 1
     },
     "jatekok": {
-      "total": 23,
+      "total": 29,
       "pages": 1
     },
     "divat": {
-      "total": 22311,
-      "pages": 75
+      "total": 22951,
+      "pages": 77
     },
     "szepseg": {
       "total": 8,
       "pages": 1
     },
     "drogeria": {
-      "total": 110,
+      "total": 109,
       "pages": 1
     },
     "baba": {
-      "total": 73,
+      "total": 77,
       "pages": 1
     },
     "sport": {
-      "total": 125,
+      "total": 141,
       "pages": 1
     },
     "egeszseg": {
@@ -78,7 +78,7 @@
       "pages": 1
     },
     "allatok": {
-      "total": 35,
+      "total": 64,
       "pages": 1
     },
     "konyv": {
@@ -94,11 +94,11 @@
       "pages": 1
     },
     "szerszam_barkacs": {
-      "total": 15,
+      "total": 12,
       "pages": 1
     },
     "auto_motor": {
-      "total": 8,
+      "total": 10,
       "pages": 1
     },
     "multi": {
@@ -106,8 +106,8 @@
       "pages": 1
     },
     "akcio": {
-      "total": 7461,
-      "pages": 25
+      "total": 7676,
+      "pages": 26
     }
   },
   "akcioMinPercent": 10
